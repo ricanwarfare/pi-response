@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/earendil-works/pi/releases/download/v1.4.0/pi-linux-x64.tar.gz",
-  "sha256": "f2e4e4329603223d03260cdb8bd5033dbdc1f73ba58ab8939db2e56546e115d2",
+  "version": "1.11.0",
+  "url": "https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-linux-x64.tar.gz",
+  "sha256": "347e2f9f2a33eca08b60587e227ea9262772bf1f344708a9b7fc31f7d2bcb6ba",
   "tools": [
     {
       "name": "rg",
@@ -15,8 +15,8 @@
     }
   ],
   "release": {
-    "id": 420119608,
-    "url": "https://github.com/earendil-works/pi/releases/tag/v1.4.0",
-    "publishedAt": "2026-10-21T22:49:48Z"
+    "id": 491916237,
+    "url": "https://github.com/earendil-works/pi/releases/tag/v1.11.0",
+    "publishedAt": "2026-12-21T22:24:09Z"
   }
 }
